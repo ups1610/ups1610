@@ -1,55 +1,60 @@
-### Hey Folks, I'm Upendra Pratap Singh 👋
+# Hi, I'm Upendra Pratap Singh 👋
 
-## I'm a Student, Competitive coder, & Developer!!
+**Software Engineer | Backend-focused Full Stack Developer**
 
+I build backend systems and full-stack applications, with a focus on Java, Spring Boot, distributed systems, cloud infrastructure, and practical AI integrations.
 
-<img align="right" alt="GIF" src="https://media.giphy.com/media/836HiJc7pgzy8iNXCn/giphy.gif" />
+- **Backend:** Java 21, Spring Boot, REST APIs, microservices
+- **Frontend:** React, JavaScript, TypeScript
+- **Data & messaging:** PostgreSQL, MySQL, MongoDB, Redis, Apache Kafka
+- **Cloud & DevOps:** AWS, Azure, Docker, Kubernetes, Helm, CI/CD
+- **AI integrations:** LLM APIs, LangChain, embeddings, FAISS, MCP, voice-agent workflows
 
-- 🌱 I’m currently learning everything 🤣
-- 👯 I’m looking to collaborate with other content creators
-- 👯 I,m open to work
-- 🥅 Goals: Contribute more to the projects and developer community
-- 📫 How to reach me: pratapsinghupendra96@.com
-- https://www.linkedin.com/in/upendrapratapsingh-1610/
-- ⚡ Fun Fact: I love to do dancing
+## Featured projects
 
+### 1. HobbyGhar — Event Booking Platform
 
-### Connect with me:
+A microservices-based event booking platform built with Java 21 and Spring Boot. The backend is split by business capability, including user identity and authentication, event discovery and booking, payment processing, and invoice generation.
 
-[<img align="left" alt="Upendra Pratap Singh | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
-[<img align="left" alt="Upendra Pratap Singh  | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="Upendra Pratap Singh  | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
-[<img align="left" alt="Upendra Pratap Singh  | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
+**Architecture and engineering highlights**
+- **User service:** JWT-based authentication, OTP verification, OAuth2 login, role-based access, user profiles and address management.
+- **Event service:** Event and booking APIs, seat holds, booking cancellation, event media uploads, and booking lifecycle handling.
+- **Payment service:** PayU payment initiation, success/failure callbacks, payment status lookup, and Kafka event publishing.
+- **Invoice service:** Kafka-driven invoice generation, PDF creation, and delivery/storage integrations.
+- **Platform:** PostgreSQL and MongoDB across service domains, Redis, Kafka, AWS integrations, Docker, Kubernetes, Helm and GitHub Actions CI/CD.
 
+The services are maintained in separate repositories. Some implementation repositories are currently private; a shareable architecture and setup guide will be added to this portfolio.
 
-<br />
+### 2. [StyleKart Returns — Bilingual AI Voice Agent](https://github.com/ups1610/stylekart-returns)
 
-### Languages and Tools:
+A RinggAI multi-agent voice workflow for a fictional fashion e-commerce retailer, backed by a FastAPI + SQLite mock commerce API. The 13-node, 36-connection flow supports English and Hindi customer conversations.
 
-<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-<!-- https://www.python.org/static/img/python-logo@2x.png -->
-<img align="left" alt="Python" width="50px" src="https://www.python.org/static/img/python-logo@2x.png" />
-<img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />
-<img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />
-<img align="left" alt="SQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" />
-<img align="left" alt="MySQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" />
-<img align="left" alt="MongoDB" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png" />
-<img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />
-<img align="left" alt="GitHub" width="26px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />
-<img align="left" alt="Terminal" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />
+**Capabilities**
+- Caller identification, customer/order lookup and item-level return eligibility.
+- Policy-aware return decisions, including delivery status, return windows, non-returnable categories and duplicate-return checks.
+- Reason capture, pickup-slot lookup and return creation only after an explicit customer confirmation.
+- Refund-status queries, damaged-item quality tickets, next-item handling and scheduled callbacks.
+- Backend-owned policy decisions, idempotent booking behaviour and voice-friendly responses.
 
-<br />
-<br />
+**Evaluation:** 31 of 31 scenarios passed in the documented evaluation: 28 exercised through live calls and 3 verified directly against the API. These are demo evaluation results, not production performance claims.
 
-[youtube]: https://www.youtube.com/channel/UCPk_8L2t-2xQv9pTyziMp0Q
-[instagram]:https://www.instagram.com/upendrapratap_16/
-[instagram]:https://www.instagram.com/thehustlersgallery/
-[linkedin]:https://www.linkedin.com/in/upendra-pratap-singh-1610/
+### 3. [Library Management System](https://github.com/ups1610/Library_Management_System)
 
-📈 My GitHub Status
+A full-stack library management application built with Spring Boot microservices and React, covering catalog, members, library operations, transactions and authentication.
 
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=ups1610&show_icons=true&theme=gotham" alt="Upendra Pratap Singh" />
-  
-<img height="120" alt="Thanks for visiting me" width="100%" src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/marquee.svg" />
+## Engineering interests
 
+- Designing clear service boundaries and reliable REST APIs.
+- Event-driven workflows and asynchronous processing with Kafka.
+- Improving performance with caching and thoughtful data access.
+- Building secure, observable and deployable cloud-native services.
+- Integrating AI agents with deterministic backend tools and workflows.
 
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/upendra-pratap-singh-1610/)
+- [GitHub](https://github.com/ups1610)
+
+---
+
+*Always interested in solving meaningful engineering problems and learning from strong teams.*
